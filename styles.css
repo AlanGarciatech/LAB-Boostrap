@@ -1,0 +1,66 @@
+
+
+body{
+    background-color: lightcoral;
+}
+
+
+.btn{
+    background-color: fuchsia;
+    font-family: fantasy;
+    color:aliceblue
+}
+
+.custom-btn {
+  background-color: #4CAF50; /* Verde personalizado */
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #45a049;
+}
+
+.custom-group .btn {
+  margin-right: 5px;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.custom-group .btn-primary {
+  background-color: #007bff;
+}
+
+.custom-group .btn-secondary {
+  background-color: #6c757d;
+}
+
+.custom-group .btn-success {
+  background-color: #28a745;
+}
+
+.custom-card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: scale(1.05);
+}
+
+.custom-card .card-body {
+  background-color: #f8f9fa;
+  padding: 20px;
+}
+
+.custom-card .btn {
+  background-color: #ff5722;
+  border: none;
+}
